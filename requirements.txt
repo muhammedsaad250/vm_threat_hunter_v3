@@ -1,0 +1,16 @@
+# VM Threat Hunting Platform v2 — Python dependencies
+# Core (required)
+fabric>=3.0
+customtkinter>=5.2
+paramiko>=3.0
+
+# Threat Intelligence (optional — enrichment disabled if missing)
+aiohttp>=3.9           # async HTTP for intel API calls
+
+# AI Analysis (optional — set ANTHROPIC_API_KEY env var or in GUI)
+anthropic>=0.25        # Claude API for AI investigation
+
+# PDF Reports (optional — PDF export disabled if missing)
+reportlab>=4.0         # professional PDF generation
+
+# No additional dependencies required for HTML/JSON/TXT reports
